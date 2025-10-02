@@ -1,0 +1,8 @@
+# Users should be able to add a product to the shopping cart
+# If the orders net value is greater than 35$ offer 2 days free shipping
+# If the user is a prime user offer 2 day free shipping
+# if the cart value is greater than 125$ offer 1 day free shipping
+# Free 2hour shopping if prime member, if the item > 25$ and Items are grocerry
+
+
+# Make the system extensible to add new offers like 10% discount if subscribed to product
